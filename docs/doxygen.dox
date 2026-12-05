@@ -1,0 +1,57 @@
+/** @mainpage mirs_esp
+
+ESP32とmicro-ROSで、モータ制御、エンコーダ計測、電圧計測、ROS通信を行うArduinoスケッチ。複数のinoを一つのスケッチとして使用する。
+
+各ファイルの説明からソースと宣言を参照できる。C/C++・Arduino・Python・JavaはDoxygenで解析する。Dart・Kotlin・ROS型定義・シェルはソース掲載ページを使う。コメントのない関数も一覧に含むが、その動作が説明済みという意味ではない。
+
+@section source_list ファイル一覧
+
+- @ref mirs26_esp/config.h "mirs26_esp/config.h"
+
+- @ref mirs26_esp/encoder.ino "mirs26_esp/encoder.ino"
+
+- @ref mirs26_esp/mirs26_esp.ino "mirs26_esp/mirs26_esp.ino"
+
+- @ref mirs26_esp/ros_setup.ino "mirs26_esp/ros_setup.ino"
+
+- @ref mirs26_esp/service_callback.ino "mirs26_esp/service_callback.ino"
+
+- @ref mirs26_esp/topic_callback.ino "mirs26_esp/topic_callback.ino"
+
+- @ref mirs26_esp/vel_ctrl.ino "mirs26_esp/vel_ctrl.ino"
+
+- @ref mirs26_esp/vlt_obserber.ino "mirs26_esp/vlt_obserber.ino"
+
+*/
+
+/** @file mirs26_esp/config.h
+ * @brief 機体のピン、通信、制御に使う定数を定義する。
+ */
+
+/** @file mirs26_esp/encoder.ino
+ * @brief 車輪のエンコーダ信号を数えて移動量計測に渡す。
+ */
+
+/** @file mirs26_esp/mirs26_esp.ino
+ * @brief ESP32とmicro-ROSで、モータ制御、エンコーダ計測、電圧計測、ROS通信を行うArduinoスケッチ。複数のinoを一つのスケッチとして使用する。
+ */
+
+/** @file mirs26_esp/ros_setup.ino
+ * @brief micro-ROSの通信、トピック、サービスと周期処理を初期化する。
+ */
+
+/** @file mirs26_esp/service_callback.ino
+ * @brief ROSサービスの要求を機体側で処理し、応答を作る。
+ */
+
+/** @file mirs26_esp/topic_callback.ino
+ * @brief 受信したROSトピックの値を機体制御へ反映する。
+ */
+
+/** @file mirs26_esp/vel_ctrl.ino
+ * @brief 車輪の計測速度と目標速度からモータ出力を求める。
+ */
+
+/** @file mirs26_esp/vlt_obserber.ino
+ * @brief バッテリー電圧を計測し、ROSへ送る値を更新する。
+ */
